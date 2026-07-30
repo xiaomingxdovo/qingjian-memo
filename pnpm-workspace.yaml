@@ -1,0 +1,5 @@
+allowBuilds:
+  electron-winstaller: false
+  sharp: false
+minimumReleaseAgeExclude:
+  - jsdom@30.0.1

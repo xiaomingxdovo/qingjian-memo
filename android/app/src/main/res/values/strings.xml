@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">轻笺</string>
+    <string name="title_activity_main">轻笺</string>
+    <string name="package_name">cn.qingjian.memo</string>
+    <string name="custom_url_scheme">qingjian</string>
+    <string name="widget_quick_add_description">新建轻笺待办</string>
+    <string name="widget_todo_list_description">可拉伸的轻笺待办列表</string>
+    <string name="widget_todo_list_title">轻笺待办</string>
+    <string name="widget_todo_empty">当前事项都完成了</string>
+    <string name="widget_todo_complete">标记为已完成</string>
+</resources>

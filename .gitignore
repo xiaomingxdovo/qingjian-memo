@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+android/.gradle/
+android/local.properties
+android/keystore.properties
+android/keystore/
+cloud-data/
+playwright-report/
+test-results/
+*.log
+.DS_Store
